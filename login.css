@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    line-height: 1.6;
+}
+
+
+.login-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, hsl(240, 10%, 3.9%) 0%, hsl(240, 8%, 6%) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background: linear-gradient(135deg, hsl(240, 6%, 10%) 0%, hsl(240, 5%, 12%) 100%);
+    border-radius: 0.75rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid hsl(240, 4%, 20%);
+    backdrop-filter: blur(8px);
+}
+
+
+.card-header {
+    padding: 2rem 2rem 0 2rem;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: hsl(0, 0%, 98%);
+    margin-bottom: 0.5rem;
+}
+
+.card-description {
+    color: hsl(240, 3.8%, 46.1%);
+    font-size: 0.875rem;
+}
+
+
+.card-content {
+    padding: 2rem;
+}
+
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: hsl(0, 0%, 98%);
+}
+
+.form-input {
+    height: 3rem;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid hsl(240, 4%, 20%);
+    background: hsl(240, 5%, 16%);
+    padding: 0 1rem;
+    font-size: 0.875rem;
+    color: hsl(0, 0%, 98%);
+    transition: all 0.2s ease;
+}
+
+.form-input::placeholder {
+    color: hsl(240, 3.8%, 46.1%);
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: hsl(217, 91%, 60%);
+    background: rgba(240, 5%, 16%, 0.8);
+    box-shadow: 0 0 0 2px hsl(217, 91%, 60%);
+}
+
+
+.forgot-password-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.forgot-password-link {
+    font-size: 0.875rem;
+    color: hsl(217, 91%, 60%);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.forgot-password-link:hover {
+    color: hsl(217, 91%, 70%);
+    text-decoration: underline;
+}
+
+
+.login-button {
+    height: 3rem;
+    width: 100%;
+    background: linear-gradient(135deg, hsl(217, 91%, 60%) 0%, hsl(217, 91%, 70%) 100%);
+    color: hsl(0, 0%, 98%);
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 30px rgba(54, 151, 252, 0.3);
+}
+
+.login-button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 30px rgba(54, 151, 252, 0.5);
+}
+
+.login-button:active {
+    transform: scale(0.98);
+}
+
+
+.signup-container {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.signup-text {
+    font-size: 0.875rem;
+    color: hsl(240, 3.8%, 46.1%);
+}
+
+.signup-link {
+    color: hsl(217, 91%, 60%);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.signup-link:hover {
+    color: hsl(217, 91%, 70%);
+    text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 0.5rem;
+    }
+    
+    .card-header {
+        padding: 1.5rem 1.5rem 0 1.5rem;
+    }
+    
+    .card-content {
+        padding: 1.5rem;
+    }
+    
+    .card-title {
+        font-size: 1.75rem;
+    }
+}
